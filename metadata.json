@@ -1,0 +1,6 @@
+{
+  "name": "Java Studio Editor",
+  "description": "Offline-first Android Java IDE with ECJ/D8 compiler, Sora editor, interactive Scanner console, Gemini AI assistant, and learning platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
